@@ -1,4 +1,5 @@
 from __future__ import annotations
+import os
 import sys
 import json
 import time
@@ -8,7 +9,7 @@ from .intent_schema import TokenStats
 from datetime import datetime
 
 # Hardcoded Configuration
-QWEN_API_KEY = "sk-6a44d15e56dd4007945ccc41b97b499c"
+QWEN_API_KEY = os.environ.get("DASHSCOPE_API_KEY") or os.environ.get("QWEN_API_KEY")
 QWEN_API_BASE = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 QWEN_CHAT_MODEL = "qwen-plus"
 
