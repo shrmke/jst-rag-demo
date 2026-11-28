@@ -51,7 +51,7 @@ import re
 
 from intent.router import analyze_intent, load_index_registry
 
-
+QWEN_API_KEY = os.environ.get("DASHSCOPE_API_KEY") or os.environ.get("QWEN_API_KEY")
 QWEN_API_BASE = (
     os.environ.get("DASHSCOPE_BASE_URL")
     or os.environ.get("QWEN_API_BASE")
