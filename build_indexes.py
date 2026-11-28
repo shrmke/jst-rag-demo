@@ -54,7 +54,7 @@ import numpy as np  # type: ignore
 import urllib.request as _ureq
 import urllib.error as _uerr
 
-QWEN_API_KEY = os.environ.get("QWEN_API_KEY", "sk-6a44d15e56dd4007945ccc41b97b499c")
+
 QWEN_API_BASE = os.environ.get("QWEN_API_BASE", "https://dashscope.aliyuncs.com/compatible-mode/v1")
 QWEN_EMBED_MODEL = os.environ.get("QWEN_EMBED_MODEL", "text-embedding-v4")
 
