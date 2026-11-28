@@ -4,7 +4,7 @@ from typing import List
 from openai import OpenAI
 
 # Configuration
-# Try to get from env, otherwise use defaults (from user snippet)
+# Read credentials only from the environment.
 QWEN_API_KEY = os.environ.get("DASHSCOPE_API_KEY") or os.environ.get("QWEN_API_KEY")
 QWEN_API_BASE = os.environ.get("QWEN_API_BASE", "https://dashscope.aliyuncs.com/compatible-mode/v1")
 # Using text-embedding-v3 as v4 is not standard yet or might be specific, ensuring fallback
