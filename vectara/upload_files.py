@@ -3,7 +3,7 @@ import json
 import requests
 import certifi
 
-API_KEY = "zut_3KLRg7xxDLWeLNSqRLOTZmqM8HoLbh6JVNAafw"
+API_KEY = os.environ["VECTARA_UPLOAD_API_KEY"]
 CORPUS_KEY = "jst_pdf"
 
 folder_path = "/Users/wangyaqi/Documents/项目/jst2/金盘上市公告"
