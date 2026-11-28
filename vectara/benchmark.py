@@ -1,9 +1,11 @@
+import os
+
 import requests
 import pandas as pd
 from tqdm import tqdm
 import time
 
-query_KEY = "zwt_3KLRg9sfGyGw-fS1MXVtQZpLMCB01UGwNTsT_g"
+query_KEY = os.environ["VECTARA_QUERY_API_KEY"]
 CORPUS_KEY = "jst_pdf"
 INPUT_XLSX = "/Users/wangyaqi/Documents/cursor_project/jst-rag-demo/jst-rag-demo/测试文件/金盘benchmark测试.xlsx"
 OUTPUT_XLSX = "vectara_benchmark_output.xlsx"
