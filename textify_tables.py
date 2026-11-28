@@ -222,7 +222,7 @@ def _html_has_merged_cells(html: str) -> bool:
 
 # ---------------- Qwen-Plus 配置（可直接在此写入你的密钥与 BASE）----------------
 # 优先使用环境变量，其次使用下方硬编码。请将 "" 改为你的真实密钥字符串。
-QWEN_API_KEY = os.environ.get("QWEN_API_KEY") or "sk-6a44d15e56dd4007945ccc41b97b499c"
+QWEN_API_KEY = os.environ.get("DASHSCOPE_API_KEY") or os.environ.get("QWEN_API_KEY")
 QWEN_API_BASE = os.environ.get("QWEN_API_BASE") or "https://dashscope.aliyuncs.com/compatible-mode/v1"
 
 def _call_qwen_plus(prompt: str, html: str, file_hint: str) -> Optional[str]:
