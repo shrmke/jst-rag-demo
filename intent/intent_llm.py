@@ -8,7 +8,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from .intent_schema import TokenStats
 from datetime import datetime
 
-# Hardcoded Configuration
+# Configuration
 QWEN_API_KEY = os.environ.get("DASHSCOPE_API_KEY") or os.environ.get("QWEN_API_KEY")
 QWEN_API_BASE = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 QWEN_CHAT_MODEL = "qwen-plus"
